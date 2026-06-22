@@ -1,0 +1,6 @@
+{
+  "name": "Hridoy Vroom and Vogue Fashion",
+  "description": "Complete premium Bangladeshi fashion e-commerce website featuring Mens wear (T-Shirts, Shirts, Pants), secure shopping cart, interactive checkout, orders tracking, user accounts, and a comprehensive Admin dashboard with sales reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
